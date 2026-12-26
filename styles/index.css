@@ -1,6 +1,10 @@
-.open-sans{
+.open-sans {
   font-family: "Open Sans", sans-serif;
   font-style: normal;
+}
+* {
+  margin: 0;
+  padding: 0;
 }
 .banner {
   background-image: url("/images/header_bg.png");
@@ -75,3 +79,127 @@ nav h2 {
   border-radius: 5px;
   font-size: 16px;
 }
+
+.main {
+  max-width: 1200px;
+  margin: 80px auto;
+}
+.about_me {
+  text-align: center;
+  background-color: rgb(220, 204, 175);
+  border-radius: 10px;
+  padding: 50px;
+}
+.personal_info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.info {
+  color: rgb(57, 186, 225);
+  font-size: 20px;
+  gap: 0px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.my_work {
+  text-align: center;
+  padding: 50px;
+}
+.gap {
+  margin: 20px;
+}
+.cards {
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+.card {
+  box-shadow: 10px 10px 20px black;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: rgb(226, 230, 229);
+  /* height: 400px; */
+  /* overflow: auto; */
+}
+.card img {
+  display: block;
+}
+.card:hover {
+  background-color: cadetblue;
+}
+.summary {
+  text-align: center;
+}
+.my_education {
+  padding: 10px;
+}
+.line_gap {
+  margin-bottom: 5px;
+}
+.uni {
+  opacity: 0.8;
+}
+.single_degree {
+  margin-bottom: 50px;
+}
+.my_experience {
+  padding: 10px;
+}
+.single_experience {
+  margin-bottom: 50px;
+}
+.flex_resume {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+.large_margin {
+  margin: 50px;
+}
+.center_btn {
+  text-align: center;
+  /* border: 5px solid red; */
+  display: block;
+  margin: 0 auto;
+  color: black;
+}
+.footer {
+  background-color: #fff8f3;
+}
+.contact_option {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px;
+  padding-bottom: 40px;
+}
+.tag_gap {
+  margin: 10px;
+}
+.icon_box img {
+  margin: 5px;
+}
+.email_contact input {
+  padding: 20px;
+  border: none;
+  display: block;
+  margin: 10px;
+}
+.email_contact textarea {
+  padding: 20px;
+  border: none;
+}
+.contact_option{
+    display: flex;
+    gap: 40px;
+}
+input[type="submit"]{
+    padding: 10px 20px;
+    background-color: orange;
+    color: black;
+    border-radius: 5px;
+}
+
